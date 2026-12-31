@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.next-sessions/
+.next-chat/
+.next-pair/
+pair-private.png
+.schema/
+*.tsbuildinfo
+.env*
+*.sqlite*
+test-results/

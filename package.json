@@ -1,0 +1,53 @@
+{
+  "name": "codex-remote",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node server.mjs --dev",
+    "start": "node server.mjs",
+    "build": "next build --webpack && tsc --noEmit",
+    "pair": "node store.mjs pair",
+    "audit": "node store.mjs audit",
+    "test:browser": "node tests/browser.mjs",
+    "test:live": "node tests/live.mjs",
+    "cloud": "node cloud.mjs",
+    "mcp:cloudflare": "node mcp.mjs",
+    "connect": "node --disable-warning=ExperimentalWarning pc.mjs connect",
+    "pc": "node --disable-warning=ExperimentalWarning pc.mjs",
+    "test:desktop": "node tests/desktop.mjs",
+    "share": "node --disable-warning=ExperimentalWarning pc.mjs choose",
+    "qr": "node --disable-warning=ExperimentalWarning link.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "radix-ui": "^1.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
